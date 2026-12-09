@@ -1283,6 +1283,7 @@ button{ font-family: inherit; }
 }
 .string-row:first-child{ border-top:0; }
 .string-row__name{ font-weight:600; }
+.string-swatch{ display:inline-block; width:12px; height:12px; border-radius:50%; background: var(--sw); box-shadow: inset 0 0 0 1px rgba(0,0,0,.25); margin-right:8px; vertical-align: 0; }
 .string-row__desc{ display:block; font-weight:400; font-size:.88rem; color: var(--ink-soft); margin-top:2px; }
 .string-row__price{
   flex:none; text-align:right; font-family: var(--font-display); font-weight:700; color: var(--blue-a11y); font-size:1.1rem;
