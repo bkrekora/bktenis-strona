@@ -1,0 +1,10 @@
+# Stary adres bktenis.netlify.app -> nowa domena bktenis.pl
+# Przekierowanie stałe (301) z zachowaniem ścieżki, np.
+# bktenis.netlify.app/serwis-rakiet-chorzow -> bktenis.pl/serwis-rakiet-chorzow
+# Ten plik czyta tylko Netlify; Cloudflare (bktenis.pl) go ignoruje (.assetsignore).
+
+[[redirects]]
+  from = "https://bktenis.netlify.app/*"
+  to = "https://bktenis.pl/:splat"
+  status = 301
+  force = true
